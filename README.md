@@ -12,4 +12,4 @@
 
 实际生视频需要本机 Chrome/Edge 的 Kimi 浏览器扩展、本地桥接服务、可用的 Muse 登录状态，以及可用的首帧图片或生图工具。这是技能说明，不附带账号、视频素材或安装脚本。
 
-参考：[Kimi 官方安装说明](https://www.kimi.com/help/kimi-browser-extension/kimi-browser-extension-introduction) · [Codex 技能说明](https://learn.chatgpt.com/docs/build-skills) · [Antigravity 技能说明](https://antigravity.google/docs/skills/)\n
+参考：[Kimi 官方安装说明](https://www.kimi.com/help/kimi-browser-extension/kimi-browser-extension-introduction) · [Codex 技能说明](https://learn.chatgpt.com/docs/build-skills) · [Antigravity 技能说明](https://antigravity.google/docs/skills/)
